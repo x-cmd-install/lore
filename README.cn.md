@@ -14,14 +14,14 @@ x install lore
 
 ## 代码洞察
 
-合计: **1,071,115** 行代码（覆盖前 5 种语言、共 **2463** 个文件）。
+合计: **1,088,699** 行代码（覆盖前 5 种语言、共 **2486** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 954,320 | 21,649 | 88,671 | 2173 |
-| Python | 89,147 | 5,529 | 17,576 | 191 |
+| Rust | 971,132 | 21,836 | 89,839 | 2196 |
+| Python | 89,887 | 5,537 | 17,689 | 191 |
 | C | 6,251 | 1,216 | 576 | 4 |
-| CHeader | 4,932 | 10,548 | 1,019 | 3 |
+| CHeader | 4,954 | 10,602 | 1,021 | 3 |
 | Yaml | 3,532 | 862 | 200 | 92 |
 
 ## 源代码
@@ -32,64 +32,64 @@ x install lore
 
 ## 发布
 
-- **最新版本**: `v0.14.0` (2026-11-17)
-- **最近提交**: 2026-12-02
+- **最新版本**: `v0.15.0` (2026-12-03)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 31 个
 
 ## 流行度
 
-- **Star**: 9,288 · **Fork**: 513 · **开放 issue**: 155 · **贡献者**: 37
+- **Star**: 9,299 · **Fork**: 515 · **开放 issue**: 155 · **贡献者**: 37
 
 ## 累计统计
 
-- **发布数**: 11 · **已合并 PR**: 0 · **开放 PR**: 46 · **已关闭 issue**: 53 · **开放 issue**: 102 · **提交数**: 1363
+- **发布数**: 12 · **已合并 PR**: 0 · **开放 PR**: 49 · **已关闭 issue**: 53 · **开放 issue**: 102 · **提交数**: 1390
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 0 | 10 | 1 | 10 | 377 |
-| last60d | 2026-10-04 | 5 | 0 | 15 | 4 | 32 | 658 |
-| 90d | 2026-09-04 | 6 | 0 | 21 | 6 | 53 | 886 |
-| last180d | 2026-06-06 | 11 | 0 | 46 | 53 | 102 | 1304 |
-| 360d | 2025-12-08 | 11 | 0 | 46 | 53 | 102 | 1360 |
-| last720d | 2024-12-13 | 11 | 0 | 46 | 53 | 102 | 1363 |
+| 30d | 2026-11-04 | 3 | 0 | 13 | 1 | 10 | 0 |
+| last60d | 2026-10-05 | 6 | 0 | 18 | 4 | 31 | 0 |
+| 90d | 2026-09-05 | 7 | 0 | 24 | 6 | 53 | 0 |
+| last180d | 2026-06-07 | 12 | 0 | 49 | 53 | 102 | 0 |
+| 360d | 2025-12-09 | 12 | 0 | 49 | 53 | 102 | 0 |
+| last720d | 2024-12-14 | 12 | 0 | 49 | 53 | 102 | 1390 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [liblore-v0.14.0-aarch64-apple-darwin-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-aarch64-apple-darwin-debug.tar.gz) | 145.1 MiB | `native/darwin/arm64` |
-| [liblore-v0.14.0-aarch64-apple-darwin.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-aarch64-apple-darwin.tar.gz) | 15.4 MiB | `native/darwin/arm64` |
-| [liblore-v0.14.0-aarch64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-aarch64-unknown-linux-gnu-debug.tar.gz) | 113.6 MiB | `native/linux/arm64/glibc` |
-| [liblore-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz) | 114.9 MiB | `native/linux/arm64/glibc` |
-| [liblore-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz) | 16.9 MiB | `native/linux/arm64/glibc` |
-| [liblore-v0.14.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-aarch64-unknown-linux-gnu.tar.gz) | 17.6 MiB | `native/linux/arm64/glibc` |
-| [liblore-v0.14.0-x86_64-pc-windows-msvc-debug.zip](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-x86_64-pc-windows-msvc-debug.zip) | 104.3 MiB | `native/win/x64` |
-| [liblore-v0.14.0-x86_64-pc-windows-msvc.zip](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-x86_64-pc-windows-msvc.zip) | 16.5 MiB | `native/win/x64` |
-| [liblore-v0.14.0-x86_64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-x86_64-unknown-linux-gnu-debug.tar.gz) | 120.2 MiB | `native/linux/x64/glibc` |
-| [liblore-v0.14.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/liblore-v0.14.0-x86_64-unknown-linux-gnu.tar.gz) | 19.0 MiB | `native/linux/x64/glibc` |
-| [lore-v0.14.0-aarch64-apple-darwin-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-aarch64-apple-darwin-debug.tar.gz) | 160.5 MiB | `native/darwin/arm64` |
-| [lore-v0.14.0-aarch64-apple-darwin.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-aarch64-apple-darwin.tar.gz) | 16.8 MiB | `native/darwin/arm64` |
-| [lore-v0.14.0-aarch64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-aarch64-unknown-linux-gnu-debug.tar.gz) | 129.7 MiB | `native/linux/arm64/glibc` |
-| [lore-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz) | 131.4 MiB | `native/linux/arm64/glibc` |
-| [lore-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz) | 18.8 MiB | `native/linux/arm64/glibc` |
-| [lore-v0.14.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-aarch64-unknown-linux-gnu.tar.gz) | 19.6 MiB | `native/linux/arm64/glibc` |
-| [lore-v0.14.0-x86_64-pc-windows-msvc-debug.zip](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-x86_64-pc-windows-msvc-debug.zip) | 115.2 MiB | `native/win/x64` |
-| [lore-v0.14.0-x86_64-pc-windows-msvc.msi](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-x86_64-pc-windows-msvc.msi) | 16.1 MiB | `native/win/x64` |
-| [lore-v0.14.0-x86_64-pc-windows-msvc.zip](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-x86_64-pc-windows-msvc.zip) | 18.0 MiB | `native/win/x64` |
-| [lore-v0.14.0-x86_64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-x86_64-unknown-linux-gnu-debug.tar.gz) | 136.2 MiB | `native/linux/x64/glibc` |
-| [lore-v0.14.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/lore-v0.14.0-x86_64-unknown-linux-gnu.tar.gz) | 21.1 MiB | `native/linux/x64/glibc` |
-| [loreserver-v0.14.0-aarch64-apple-darwin-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-aarch64-apple-darwin-debug.tar.gz) | 145.0 MiB | `native/darwin/arm64` |
-| [loreserver-v0.14.0-aarch64-apple-darwin.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-aarch64-apple-darwin.tar.gz) | 14.6 MiB | `native/darwin/arm64` |
-| [loreserver-v0.14.0-aarch64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-aarch64-unknown-linux-gnu-debug.tar.gz) | 108.6 MiB | `native/linux/arm64/glibc` |
-| [loreserver-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz) | 109.7 MiB | `native/linux/arm64/glibc` |
-| [loreserver-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz) | 15.1 MiB | `native/linux/arm64/glibc` |
-| [loreserver-v0.14.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-aarch64-unknown-linux-gnu.tar.gz) | 16.3 MiB | `native/linux/arm64/glibc` |
-| [loreserver-v0.14.0-x86_64-pc-windows-msvc-debug.zip](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-x86_64-pc-windows-msvc-debug.zip) | 103.6 MiB | `native/win/x64` |
-| [loreserver-v0.14.0-x86_64-pc-windows-msvc.zip](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-x86_64-pc-windows-msvc.zip) | 16.5 MiB | `native/win/x64` |
-| [loreserver-v0.14.0-x86_64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-x86_64-unknown-linux-gnu-debug.tar.gz) | 118.6 MiB | `native/linux/x64/glibc` |
-| [loreserver-v0.14.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.14.0/loreserver-v0.14.0-x86_64-unknown-linux-gnu.tar.gz) | 17.7 MiB | `native/linux/x64/glibc` |
+| [liblore-v0.15.0-aarch64-apple-darwin-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-aarch64-apple-darwin-debug.tar.gz) | 70.7 MiB | `native/darwin/arm64` |
+| [liblore-v0.15.0-aarch64-apple-darwin.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-aarch64-apple-darwin.tar.gz) | 20.7 MiB | `native/darwin/arm64` |
+| [liblore-v0.15.0-aarch64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-aarch64-unknown-linux-gnu-debug.tar.gz) | 56.3 MiB | `native/linux/arm64/glibc` |
+| [liblore-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz) | 54.5 MiB | `native/linux/arm64/glibc` |
+| [liblore-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz) | 22.7 MiB | `native/linux/arm64/glibc` |
+| [liblore-v0.15.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-aarch64-unknown-linux-gnu.tar.gz) | 24.0 MiB | `native/linux/arm64/glibc` |
+| [liblore-v0.15.0-x86_64-pc-windows-msvc-debug.zip](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-x86_64-pc-windows-msvc-debug.zip) | 65.7 MiB | `native/win/x64` |
+| [liblore-v0.15.0-x86_64-pc-windows-msvc.zip](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-x86_64-pc-windows-msvc.zip) | 22.7 MiB | `native/win/x64` |
+| [liblore-v0.15.0-x86_64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-x86_64-unknown-linux-gnu-debug.tar.gz) | 57.4 MiB | `native/linux/x64/glibc` |
+| [liblore-v0.15.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/liblore-v0.15.0-x86_64-unknown-linux-gnu.tar.gz) | 25.8 MiB | `native/linux/x64/glibc` |
+| [lore-v0.15.0-aarch64-apple-darwin-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-aarch64-apple-darwin-debug.tar.gz) | 77.6 MiB | `native/darwin/arm64` |
+| [lore-v0.15.0-aarch64-apple-darwin.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-aarch64-apple-darwin.tar.gz) | 22.6 MiB | `native/darwin/arm64` |
+| [lore-v0.15.0-aarch64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-aarch64-unknown-linux-gnu-debug.tar.gz) | 62.6 MiB | `native/linux/arm64/glibc` |
+| [lore-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz) | 60.7 MiB | `native/linux/arm64/glibc` |
+| [lore-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz) | 25.2 MiB | `native/linux/arm64/glibc` |
+| [lore-v0.15.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-aarch64-unknown-linux-gnu.tar.gz) | 26.5 MiB | `native/linux/arm64/glibc` |
+| [lore-v0.15.0-x86_64-pc-windows-msvc-debug.zip](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-x86_64-pc-windows-msvc-debug.zip) | 72.0 MiB | `native/win/x64` |
+| [lore-v0.15.0-x86_64-pc-windows-msvc.msi](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-x86_64-pc-windows-msvc.msi) | 21.6 MiB | `native/win/x64` |
+| [lore-v0.15.0-x86_64-pc-windows-msvc.zip](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-x86_64-pc-windows-msvc.zip) | 24.7 MiB | `native/win/x64` |
+| [lore-v0.15.0-x86_64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-x86_64-unknown-linux-gnu-debug.tar.gz) | 63.5 MiB | `native/linux/x64/glibc` |
+| [lore-v0.15.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-x86_64-unknown-linux-gnu.tar.gz) | 28.5 MiB | `native/linux/x64/glibc` |
+| [loreserver-v0.15.0-aarch64-apple-darwin-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-aarch64-apple-darwin-debug.tar.gz) | 48.6 MiB | `native/darwin/arm64` |
+| [loreserver-v0.15.0-aarch64-apple-darwin.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-aarch64-apple-darwin.tar.gz) | 13.9 MiB | `native/darwin/arm64` |
+| [loreserver-v0.15.0-aarch64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-aarch64-unknown-linux-gnu-debug.tar.gz) | 37.1 MiB | `native/linux/arm64/glibc` |
+| [loreserver-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz) | 35.9 MiB | `native/linux/arm64/glibc` |
+| [loreserver-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz) | 14.3 MiB | `native/linux/arm64/glibc` |
+| [loreserver-v0.15.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-aarch64-unknown-linux-gnu.tar.gz) | 14.9 MiB | `native/linux/arm64/glibc` |
+| [loreserver-v0.15.0-x86_64-pc-windows-msvc-debug.zip](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-x86_64-pc-windows-msvc-debug.zip) | 43.6 MiB | `native/win/x64` |
+| [loreserver-v0.15.0-x86_64-pc-windows-msvc.zip](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-x86_64-pc-windows-msvc.zip) | 15.2 MiB | `native/win/x64` |
+| [loreserver-v0.15.0-x86_64-unknown-linux-gnu-debug.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-x86_64-unknown-linux-gnu-debug.tar.gz) | 39.0 MiB | `native/linux/x64/glibc` |
+| [loreserver-v0.15.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/EpicGames/lore/releases/download/v0.15.0/loreserver-v0.15.0-x86_64-unknown-linux-gnu.tar.gz) | 16.2 MiB | `native/linux/x64/glibc` |
 
 ## 改进这些数据
 
@@ -100,4 +100,4 @@ lore 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T00:40:21Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T02:43:30Z._
