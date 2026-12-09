@@ -14,14 +14,14 @@ x install lore
 
 ## Code insight
 
-Total: **1,112,018** lines of code across **2521** files in the top 5 languages.
+Total: **1,116,703** lines of code across **2526** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 992,460 | 21,926 | 91,452 | 2227 |
-| Python | 91,684 | 5,580 | 18,018 | 195 |
+| Rust | 996,367 | 21,946 | 91,714 | 2230 |
+| Python | 92,457 | 5,591 | 18,177 | 197 |
 | C | 6,251 | 1,216 | 576 | 4 |
-| CHeader | 5,007 | 11,533 | 1,035 | 3 |
+| CHeader | 5,008 | 11,538 | 1,035 | 3 |
 | Yaml | 3,544 | 872 | 200 | 92 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,112,018** lines of code across **2521** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.0` (2026-12-03)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 9,331 · **Forks**: 522 · **Open issues**: 157 · **Contributors**: 41
+- **Stars**: 9,344 · **Forks**: 525 · **Open issues**: 158 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 0 · **Open PRs**: 31 · **Closed issues**: 79 · **Open issues**: 78 · **Commits**: 1435
+- **Releases**: 12 · **Merged PRs**: 0 · **Open PRs**: 31 · **Closed issues**: 80 · **Open issues**: 78 · **Commits**: 1448
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 0 | 14 | 1 | 10 | 327 |
-| last60d | 2026-10-09 | 5 | 0 | 16 | 7 | 28 | 664 |
-| 90d | 2026-09-09 | 7 | 0 | 20 | 10 | 47 | 909 |
-| last180d | 2026-06-11 | 12 | 0 | 31 | 79 | 78 | 1324 |
-| 360d | 2025-12-13 | 12 | 0 | 31 | 79 | 78 | 1429 |
-| last720d | 2024-12-18 | 12 | 0 | 31 | 79 | 78 | 1435 |
+| 30d | 2026-11-09 | 2 | 0 | 15 | 1 | 11 | 340 |
+| last60d | 2026-10-10 | 5 | 0 | 17 | 8 | 28 | 677 |
+| 90d | 2026-09-10 | 7 | 0 | 20 | 11 | 45 | 922 |
+| last180d | 2026-06-12 | 12 | 0 | 31 | 80 | 78 | 1337 |
+| 360d | 2025-12-14 | 12 | 0 | 31 | 80 | 78 | 1442 |
+| last720d | 2024-12-19 | 12 | 0 | 31 | 80 | 78 | 1448 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for lore lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:22:45Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:34:28Z._
