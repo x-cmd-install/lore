@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 68633149,
       "digest": "sha256:c319d2fe1fcef2b914aaec89d6147a33cc985bcd2c7303bf9789778f79626c9c",
-      "download_count": 40,
+      "download_count": 56,
       "created_at": "2026-12-16T13:00:30Z",
       "updated_at": "2026-12-16T13:00:35Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-aarch64-apple-darwin-debug.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 21242954,
       "digest": "sha256:e9fed72e4d3fac85137971aabc8f3db59d1971633954ef63698f5479dc7790cf",
-      "download_count": 25,
+      "download_count": 39,
       "created_at": "2026-12-16T13:00:35Z",
       "updated_at": "2026-12-16T13:00:36Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-aarch64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 61532995,
       "digest": "sha256:bb17d3a0ea95ee86d82dea357b0ee3f93633b4ff42cbb48ff4cbbebe712f2f3b",
-      "download_count": 13,
+      "download_count": 19,
       "created_at": "2026-12-16T13:00:37Z",
       "updated_at": "2026-12-16T13:00:40Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-aarch64-unknown-linux-gnu-debug.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 60402183,
       "digest": "sha256:19497d6d60f2a6cec4a4437d23e73e3623aac3a2665e843a6b5f9099dbaaeef6",
-      "download_count": 12,
+      "download_count": 17,
       "created_at": "2026-12-16T13:00:40Z",
       "updated_at": "2026-12-16T13:00:45Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 25262911,
       "digest": "sha256:35f028e8a3e29cacad2401cd04e816ab90cb9b540198057cccf9757dd01e59ba",
-      "download_count": 13,
+      "download_count": 20,
       "created_at": "2026-12-16T13:00:45Z",
       "updated_at": "2026-12-16T13:00:47Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 26296622,
       "digest": "sha256:084858b21725c6f1ac75f68096180e5ac313f7dffff34f1e01e9486a74c96515",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-12-16T13:00:48Z",
       "updated_at": "2026-12-16T13:00:49Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 74090876,
       "digest": "sha256:406021bd25a1f255c463383d02021ace46e772311e1b119a0678851ba1103ba7",
-      "download_count": 34,
+      "download_count": 43,
       "created_at": "2026-12-16T13:00:50Z",
       "updated_at": "2026-12-16T13:00:53Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-x86_64-pc-windows-msvc-debug.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 25593601,
       "digest": "sha256:b012d4b7f2111955c59fc17db7217db7cb6d3dd1bdcf534146316a9f0de8cee6",
-      "download_count": 119,
+      "download_count": 145,
       "created_at": "2026-12-16T13:00:54Z",
       "updated_at": "2026-12-16T13:00:56Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-x86_64-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 63060712,
       "digest": "sha256:60b5833f787997bbcb2e5fde70270c2c6d7a13ae79a4bfbc4e5d9237040d3f50",
-      "download_count": 12,
+      "download_count": 17,
       "created_at": "2026-12-16T13:00:56Z",
       "updated_at": "2026-12-16T13:01:00Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-x86_64-unknown-linux-gnu-debug.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 28263322,
       "digest": "sha256:c06614c71aaa91507d9f4565f2659946342750f2d01c0cac5235c3119f71f213",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-16T13:01:00Z",
       "updated_at": "2026-12-16T13:01:04Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/liblore-v0.16.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 74184011,
       "digest": "sha256:4701a3511791ddae5fb0b472cb16a51567d06098d512926ed19c4497545bbf39",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-16T13:01:04Z",
       "updated_at": "2026-12-16T13:01:07Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-aarch64-apple-darwin-debug.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 22793142,
       "digest": "sha256:16cca3833f52fc224d62751e8170676dada90ecc0d04ade1a6e7037a7b49fe50",
-      "download_count": 96,
+      "download_count": 137,
       "created_at": "2026-12-16T13:01:08Z",
       "updated_at": "2026-12-16T13:01:10Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-aarch64-apple-darwin.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 67881578,
       "digest": "sha256:0619927d4b63c25d2e1bd340e35f6da975ba9a690d02173dd8ef28a44c807832",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-16T13:01:10Z",
       "updated_at": "2026-12-16T13:01:13Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-aarch64-unknown-linux-gnu-debug.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 66702354,
       "digest": "sha256:35bc98f7b1d91af69627413fa5fdac428dfb35aa0b370e1d8c52fcfa45521552",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-16T13:01:14Z",
       "updated_at": "2026-12-16T13:01:17Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 27705714,
       "digest": "sha256:12b9ebdda4c9c876caf7df7fae04f52499797bdd6c11d6f99ff2317759a4fc3e",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-12-16T13:01:18Z",
       "updated_at": "2026-12-16T13:01:19Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 28807160,
       "digest": "sha256:333584e8da9307a378f2844c4d279cce691c4ef50a4d6a7f20e5f113e69fba4b",
-      "download_count": 23,
+      "download_count": 34,
       "created_at": "2026-12-16T13:01:20Z",
       "updated_at": "2026-12-16T13:01:21Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 80585340,
       "digest": "sha256:52f9d6bd7b3dac2ec232278515d30cd69a696f882d6f888a9a861a9c71c19e9a",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-16T13:01:22Z",
       "updated_at": "2026-12-16T13:01:26Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-x86_64-pc-windows-msvc-debug.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 24129536,
       "digest": "sha256:d2aaea32b8623ca525027477d840fafb9a9ae44f115f456d2d284def76dff898",
-      "download_count": 219,
+      "download_count": 250,
       "created_at": "2026-12-16T13:01:27Z",
       "updated_at": "2026-12-16T13:01:28Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-x86_64-pc-windows-msvc.msi"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 27641946,
       "digest": "sha256:ec89e5a9112924f9c0c0add8b68f7121b6d093e6fbe30d778b8ab145b7664324",
-      "download_count": 986,
+      "download_count": 1240,
       "created_at": "2026-12-16T13:01:29Z",
       "updated_at": "2026-12-16T13:01:30Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-x86_64-pc-windows-msvc.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 69282251,
       "digest": "sha256:ce1eca51f1955a4394653c291a36dcdf6d94ce9628c652738d174fda05d0ce4c",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-16T13:01:31Z",
       "updated_at": "2026-12-16T13:01:34Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-x86_64-unknown-linux-gnu-debug.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 30980296,
       "digest": "sha256:f07340b06324b583e130280a0da0f7e3c3d78ed1b48c944ab10d28b52274eb04",
-      "download_count": 1043,
+      "download_count": 1399,
       "created_at": "2026-12-16T13:01:34Z",
       "updated_at": "2026-12-16T13:01:36Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/lore-v0.16.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 47771772,
       "digest": "sha256:b8f72a4b12ab5e891c297aadb6413ac8bb72d2ad8da223fc4fc312e23f72c7c1",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-16T13:01:37Z",
       "updated_at": "2026-12-16T13:01:41Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-aarch64-apple-darwin-debug.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 14004393,
       "digest": "sha256:d1b34e49ed2e888c38aae05e5e8bb8139525ecf2682195aed9a57041a66bf0ce",
-      "download_count": 49,
+      "download_count": 80,
       "created_at": "2026-12-16T13:01:41Z",
       "updated_at": "2026-12-16T13:01:42Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-aarch64-apple-darwin.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 37836376,
       "digest": "sha256:d0d8201c24f7b86ce06e6f8b73a9df6e93907af40b44fb362884418826ed57a3",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-16T13:01:43Z",
       "updated_at": "2026-12-16T13:01:45Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-aarch64-unknown-linux-gnu-debug.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 36758808,
       "digest": "sha256:e622944386490d7f946897c0d8f5d31f33a8bf6758efa9ef97068ef16e0ed8ca",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-16T13:01:45Z",
       "updated_at": "2026-12-16T13:01:47Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-aarch64-unknown-linux-gnu-neoverse-512tvb-debug.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 14765066,
       "digest": "sha256:cd2b05ec0d51f88970b9242f8df162150fe8a482e93defaad5c5a662906e22a3",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-16T13:01:48Z",
       "updated_at": "2026-12-16T13:01:49Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-aarch64-unknown-linux-gnu-neoverse-512tvb.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 15375698,
       "digest": "sha256:e68a2741a6a49d8fdb34b58a692787067c5cdc8c11cf267e5a9d9feadb6cd953",
-      "download_count": 20,
+      "download_count": 31,
       "created_at": "2026-12-16T13:01:49Z",
       "updated_at": "2026-12-16T13:01:50Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 47978688,
       "digest": "sha256:7f3a92dcdf05c51860a7980e5552fe7b055f9ed235e840c053ae01aba03794bf",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-16T13:01:51Z",
       "updated_at": "2026-12-16T13:01:54Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-x86_64-pc-windows-msvc-debug.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 16710968,
       "digest": "sha256:6ab4957f13da874688d4355e9e54c1fb56a4ee67798a4accd55d115a9006720e",
-      "download_count": 493,
+      "download_count": 645,
       "created_at": "2026-12-16T13:01:55Z",
       "updated_at": "2026-12-16T13:01:56Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-x86_64-pc-windows-msvc.zip"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 39919409,
       "digest": "sha256:5630ee4656aa070006bf2168c57eba059100ea73b51d764f0af59843113237cd",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-12-16T13:01:56Z",
       "updated_at": "2026-12-16T13:01:58Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-x86_64-unknown-linux-gnu-debug.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 16304069,
       "digest": "sha256:326f2044480736b72ad3381e6fce20c806684c6726aeb94635e5565edda1a0a4",
-      "download_count": 847,
+      "download_count": 1168,
       "created_at": "2026-12-16T13:01:59Z",
       "updated_at": "2026-12-16T13:02:00Z",
       "browser_download_url": "https://github.com/EpicGames/lore/releases/download/v0.16.0/loreserver-v0.16.0-x86_64-unknown-linux-gnu.tar.gz"
