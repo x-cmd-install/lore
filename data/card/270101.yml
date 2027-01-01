@@ -1,0 +1,204 @@
+about:
+  description: "Lore is a next-generation, open source version control system"
+  license: MIT
+  homepage: https://lore.org
+  head: 548ba53
+  archived: false
+  latestVersion: "v0.16.0"
+  latestRelease: "v0.16.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-01T08:52:15Z
+timeline:
+  created: 2026-05-21
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-16
+  lastRelease: 2026-12-16
+  lastPrerelease: 
+popularity:
+  star: 9608
+  watcher: 49
+  fork: 555
+  release: 13
+  contributor: 43
+  pullRequest: 174
+  issue: 179
+language:
+  Rust: 55430904
+  Python: 5314255
+  C: 1231421
+  Shell: 178316
+  HCL: 48041
+  JavaScript: 41293
+  Go Template: 36913
+  PowerShell: 13018
+  Dockerfile: 3505
+  Handlebars: 403
+totalBytes: 62298069
+recent:
+  last30d:
+    since: 2026-12-02
+    release: 2
+    mergedPR: 0
+    openPR: 23
+    closedIssue: 1
+    openIssue: 23
+    commit: 406
+  last60d:
+    since: 2026-11-02
+    release: 4
+    mergedPR: 0
+    openPR: 27
+    closedIssue: 4
+    openIssue: 31
+    commit: 834
+  last90d:
+    since: 2026-10-03
+    release: 7
+    mergedPR: 0
+    openPR: 29
+    closedIssue: 10
+    openIssue: 50
+    commit: 1101
+  last180d:
+    since: 2026-07-05
+    release: 11
+    mergedPR: 0
+    openPR: 37
+    closedIssue: 37
+    openIssue: 84
+    commit: 1619
+  last360d:
+    since: 2026-01-06
+    release: 13
+    mergedPR: 0
+    openPR: 42
+    closedIssue: 82
+    openIssue: 97
+    commit: 1788
+  last720d:
+    since: 2025-01-11
+    release: 13
+    mergedPR: 0
+    openPR: 42
+    closedIssue: 82
+    openIssue: 97
+    commit: 1795
+total:
+  release: 13
+  mergedPR: 0
+  openPR: 42
+  closedIssue: 82
+  openIssue: 97
+  commit: 1795
+---
+path: /home/runner/.x-repo/github.com/EpicGames/lore
+collectedAt: 2027-01-01T08:52:31Z
+loc:
+  Rust:
+    code: 1212473
+    comments: 22852
+    blanks: 107233
+    files: 2520
+  Python:
+    code: 110721
+    comments: 5860
+    blanks: 20997
+    files: 224
+  C:
+    code: 9334
+    comments: 1786
+    blanks: 764
+    files: 5
+  CHeader:
+    code: 5312
+    comments: 14829
+    blanks: 1101
+    files: 3
+  Toml:
+    code: 4109
+    comments: 1242
+    blanks: 600
+    files: 66
+  Yaml:
+    code: 3545
+    comments: 874
+    blanks: 200
+    files: 92
+  Protobuf:
+    code: 2598
+    comments: 4742
+    blanks: 901
+    files: 38
+  Sh:
+    code: 2537
+    comments: 760
+    blanks: 304
+    files: 32
+  Json:
+    code: 1369
+    comments: 0
+    blanks: 0
+    files: 11
+  Hcl:
+    code: 1097
+    comments: 156
+    blanks: 234
+    files: 10
+  Pan:
+    code: 929
+    comments: 13
+    blanks: 42
+    files: 2
+  JavaScript:
+    code: 789
+    comments: 102
+    blanks: 84
+    files: 3
+  Css:
+    code: 476
+    comments: 113
+    blanks: 65
+    files: 1
+  Bash:
+    code: 387
+    comments: 148
+    blanks: 47
+    files: 1
+  PowerShell:
+    code: 220
+    comments: 47
+    blanks: 22
+    files: 1
+  Dockerfile:
+    code: 60
+    comments: 12
+    blanks: 23
+    files: 3
+  Svg:
+    code: 32
+    comments: 0
+    blanks: 0
+    files: 6
+  Handlebars:
+    code: 10
+    comments: 1
+    blanks: 3
+    files: 1
+  Markdown:
+    code: 0
+    comments: 38353
+    blanks: 13462
+    files: 339
+  Text:
+    code: 0
+    comments: 273
+    blanks: 46
+    files: 2
+total:
+  code: 1357728
+  comments: 238426
+  blanks: 157236
+  files: 3360
+---
+
+---
